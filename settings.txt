@@ -1,0 +1,7 @@
+# How often to ping, in minutes: 5 | 10 | 15 | 30 | 60 (default: 5)
+# The central coordinator ticks every 5 min; pings happen when due.
+CADENCE_MINUTES=5
+
+# Email on downtime: true | false (default: true)
+# GitHub emails you when a scheduled run fails.
+ALERT_ON_DOWN=true
